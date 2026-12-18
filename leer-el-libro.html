@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leer el libro · Arte y técnicas en alfarería · San Juan de Oriente</title>
+  <meta name="description" content="Leé en línea «Arte y técnicas en alfarería», el libro sobre el trabajo del barro en San Juan de Oriente, Masaya: pasá las hojas como en un libro de verdad.">
+  <meta name="theme-color" content="#E16F26">
+  <meta property="og:title" content="Leer el libro · Arte y técnicas en alfarería">
+  <meta property="og:description" content="El libro completo, para hojearlo en línea.">
+  <meta property="og:image" content="img/libro-estuche.png">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bowlby+One&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/libro.css">
+  <link rel="preload" as="image" href="img/libro/tapa-frente.jpg">
+  <script src="js/main.js" defer></script>
+  <script src="js/libro.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="header__logo" href="index.html" aria-label="Arte y técnicas en alfarería, inicio">
+        <img src="img/logo.png" alt="Arte y técnicas en alfarería" width="640" height="175">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="extraccion-del-barro.html">Extracción del barro</a></li>
+          <li><a href="elaboracion-de-una-pieza.html">Elaboración de una pieza</a></li>
+          <li><a href="leer-el-libro.html" aria-current="page">Leer el libro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero-proceso hero-proceso--corto rayado">
+      <span class="circulo circulo--grande" aria-hidden="true"></span>
+      <span class="circulo circulo--chico" aria-hidden="true"></span>
+      <div class="wrap revelar">
+        <span class="etiqueta">Edición digital</span>
+        <h1>Leer el libro</h1>
+        <p class="subtitulo">Abrilo y pasá las hojas como si lo tuvieras en las manos.</p>
+      </div>
+    </section>
+
+    <section class="lector cerrado" aria-label="Libro «Arte y técnicas en alfarería»">
+      <div class="lector__escena">
+        <div class="libro">
+          <div class="libro__sombra" aria-hidden="true"></div>
+          <div class="bloque bloque--izq" aria-hidden="true"></div>
+          <div class="bloque bloque--der" aria-hidden="true"></div>
+          <div class="libro__hojas"></div>
+          <div class="proyeccion proyeccion--izq" aria-hidden="true"></div>
+          <div class="proyeccion proyeccion--der" aria-hidden="true"></div>
+        </div>
+        <p class="lector__aviso" aria-hidden="true">Tocá la portada para abrir</p>
+      </div>
+
+      <div class="lector__controles">
+        <button class="lector__flecha" type="button" data-anterior aria-label="Página anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="lector__centro">
+          <p class="lector__estado" aria-live="polite">Portada</p>
+          <input class="lector__barra" type="range" min="0" max="23" step="1" value="0" aria-label="Ir a una página del libro">
+        </div>
+        <button class="lector__flecha" type="button" data-siguiente aria-label="Página siguiente">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <div class="lector__extra">
+          <button class="lector__boton" type="button" data-ampliar>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg>
+            Ver página en grande
+          </button>
+          <button class="lector__boton" type="button" data-pantalla>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+            Pantalla completa
+          </button>
+        </div>
+      </div>
+      <p class="lector__ayuda">Arrastrá la esquina de la hoja, tocá la página o usá las flechas del teclado.</p>
+      <noscript><p class="lector__nojs">Para hojear el libro necesitás activar JavaScript en tu navegador.</p></noscript>
+    </section>
+
+    <dialog class="ampliada" aria-label="Página ampliada">
+      <button class="ampliada__cerrar" type="button" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="ampliada__marco"></div>
+    </dialog>
+
+    <nav class="paginacion" aria-label="Entre páginas">
+      <div class="wrap">
+        <a href="index.html"><small>← Volver a</small><strong>Inicio</strong></a>
+        <a class="sig" href="extraccion-del-barro.html"><small>Ver el proceso →</small><strong>Extracción del barro</strong></a>
+      </div>
+    </nav>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <img class="footer__logo" src="img/logo.png" alt="Arte y técnicas en alfarería" width="640" height="175" loading="lazy">
+      <p>San Juan de Oriente, Masaya · Nicaragua</p>
+      <a class="footer__ig" href="https://www.instagram.com/arte_y_alfareria" target="_blank" rel="noopener" aria-label="Instagram de Arte y Alfarería (se abre en otra pestaña)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+        @arte_y_alfareria
+      </a>
+      <div class="footer__academico">
+        <p class="footer__etiqueta">Proyecto académico</p>
+        <p>Proyecto de tesis · Diseño gráfico</p>
+        <p>Universidad Americana (UAM)</p>
+      </div>
+      <p class="credito">© <span data-anio>2026</span> · Arte y Alfarería · Todos los derechos reservados.</p>
+
+      <a class="arriba" href="#">Volver arriba ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
